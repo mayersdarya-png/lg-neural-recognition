@@ -1,0 +1,21 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated datasets
+data/*.npz
+data/*.npy
+
+# macOS
+.DS_Store
+
+# PyCharm
+.idea/
+
+# Temporary files
+*.log
